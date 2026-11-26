@@ -52,8 +52,8 @@ version = "0.1.0"
 kind = "path"
 source = "app"
 module_prefix = "VerdantStudio"
-tree_sha256 = "8a90990b879866bbff5311c399e68f5fcc472f76a2c484b348d804d6cbd4e9e2"
-manifest_sha256 = "c8685d8300656cfc18ba02ffc7c77c0ca64cd71eac1f8ff232d4592a3b994db3"
+tree_sha256 = "37c356ec6bf35b3e3d0242c4e06678c1bf1a0e47e52a9d08d38faf62d9bc1ea6"
+manifest_sha256 = "13ffff57262d0b46a90f1faedfc33a986d0f133471d15cd7f62450bb09a0488f"
 imports = []
 
 [[source_package]]
